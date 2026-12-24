@@ -1,15 +1,17 @@
-# Hero Watch
+# Hero Watch 7.0
 
 **Investigate signs of cryptocurrency mining on Windows**  
 فحص مؤشرات تعدين العملات الرقمية على ويندوز
 
-[Download for Windows x64 · تحميل البرنامج](Hero-Watch.exe?raw=true)   ·   [English](#english)   ·   [العربية](#العربية)
+[Download for Windows x64 · تحميل البرنامج](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/latest/download/HeroWatch.exe)   ·   [Release notes · الإصدار](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/tag/v7.0.0)   ·   [English](#english)   ·   [العربية](#العربية)
 
 ![Hero Watch interface with illustrative data](Hero-Watch.png)
 
 *Interface preview with sample data · معاينة الواجهة ببيانات تجريبية*
 
 ## English
+
+Download **HeroWatch.exe** from Releases and run it on Windows x64. The .NET 10 runtime is bundled. For wider process access or to manage startup entries, tasks and services, choose **Run as administrator** and repeat the scan or selection in the new window. Unsaved results are cleared.
 
 Start with **Scan processes** when a PC is unusually busy. Open **Startup** to check how a suspicious program might return after a reboot.
 
@@ -23,6 +25,8 @@ Third-party notices are included with the embedded runtime.
 
 ## العربية
 
+نزّل **HeroWatch.exe** من صفحة الإصدارات وشغّله على ويندوز 64 بت. البرنامج فيه بيئة تشغيل ‎.NET 10 ومش محتاج تثبيتها. لو محتاج تفحص عمليات محمية أو تعدّل عناصر بدء التشغيل والمهام والخدمات، اضغط **Run as administrator**. احفظ أي نتائج محتاجها قبل إعادة التشغيل، وبعدها كرّر الفحص أو الاختيار.
+
 لو لاحظت استهلاكًا مرتفعًا للمعالج، ابدأ بفحص العمليات عبر **Scan processes**. افتح **Startup** لمعرفة ما قد يُعيد تشغيل البرنامج بعد إعادة تشغيل الجهاز.
 
 1. اختر **Choose files** لفحص ملف أو مستند أوفيس، أو **Full system scan** لفحص وحدات التخزين الجاهزة.
@@ -31,16 +35,16 @@ Third-party notices are included with the embedded runtime.
 
 تعمل الأداة بقواعد YARA-X محلية وتحلل وحدات الماكرو في أوفيس. قد تطابق البرامج السليمة بعض القواعد، وقد يتعذر فحص ملفات أو عمليات محمية. راجع الأدلة قبل الحذف.
 
-## Windows x64 · التشغيل والتحقق
+## Verify the download · التحقق من الملف
 
-This unsigned Windows build requires administrator access and .NET Framework. Check the SHA-256 before running it on a PC you administer.
-
-الملف غير موقّع رقميًا ويحتاج إلى صلاحيات المسؤول وإطار ‎.NET Framework. قارن بصمة الملف بالقيمة التالية قبل التشغيل.
+This build is unsigned. The checksum checks that the file matches this release. It does not verify publisher identity. Windows may prompt before opening the file. The app can unpack runtime components to your temporary folder.
+ 
+النسخة دي غير موقّعة رقميًا. بصمة الملف بتساعدك تتأكد إن النسخة اللي نزّلتها مطابقة للإصدار، لكنها ما بتثبتش هوية الناشر. البرنامج ممكن يفك مكونات تشغيل في مجلد الملفات المؤقتة.
 
 ~~~powershell
-Get-FileHash .\Hero-Watch.exe -Algorithm SHA256
+Get-FileHash .\HeroWatch.exe -Algorithm SHA256
 ~~~
 
 ~~~text
-ed0e0a996535797b60d9d08afe38e307d9a4c315e73ace7cbb1f374bd2400c50
+d027e18d8a09487d620cea648d4ad8c44804ad30a49ac256e99645094a466566
 ~~~
